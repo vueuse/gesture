@@ -80,7 +80,7 @@
     "ts-jest": "^29.1.2",
     "typescript": "^5.3.3",
     "unbuild": "^2.0.0",
-    "vite": "^5.1.4",
+    "vite": "^6.4.6",
     "vite-plugin-windicss": "^1.9.3",
     "vitepress": "^0.22.4",
     "vue": "^3.4.19",
